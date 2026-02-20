@@ -1,2 +1,3 @@
-# modern-mobile-app-ut2q
-Automated issue comment bot repository
+# Modern Mobile App Ut2Q
+
+Automated issue comment bot repository.
